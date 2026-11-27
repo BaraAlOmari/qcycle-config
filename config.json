@@ -1,5 +1,12 @@
 {
   "latestVersion": "1.4.6",
   "forceUpdate": true,
-  "announcements": []
+  "announcements": [
+    {
+      "title": "Notice: Temporary Closure of Olympic Cycling Track 🚫",
+      "message": "Please be aware that a section of the Olympic Cycling Track, parallel to Lusail Shooting Club up to Lusail International Circuit, will be closed temporarily due to the upcoming Formula 1 Event.\nClosure Dates: From 24th of November to 29th of November 2026.\nKindly plan your rides accordingly, and we appreciate your understanding.",
+      "ar_title": "إشعار هام: إغلاق جزئي ومؤقت للمسار الأولمبي للدراجات 🚫",
+      "ar_message": "نرجو أن تكونوا على علم بأن جزء من المسار الأولمبي للدراجات الموازي لنادي لوسيل للرماية وصولاً إلى حلبة لوسيل الدولية، سيتم إغلاقه مؤقتاً بسبب الحدث القادم لسباق فورمولا 1.\nمواعيد الإغلاق: من 24 نوفمبر ولغاية 29 نوفمبر 2026.\nنرجو منكم تنسيق أوقات ركوب الدراجات الخاصة بكم وتقدر تفهمكم."
+    }
+  ]
 }
