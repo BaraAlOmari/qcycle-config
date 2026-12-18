@@ -1,12 +1,5 @@
 {
   "latestVersion": "1.4.7",
   "forceUpdate": false,
-  "announcements": [
-    {
-      "title": "Navigation Temporarily Unavailable",
-      "message": "We're currently experiencing a temporary outage with our navigation service provider. As a result, route planning and navigation may be temporarily unavailable.\n\n🔧 We're aware of the issue and are waiting for the service to be restored.\n\n🚴 You can still enjoy the other features of QCycle in the meantime!\n\nThanks for your patience and understanding. 💚",
-      "ar_title": "الملاحة غير متاحة مؤقتًا",
-      "ar_message": "نواجه حاليًا انقطاعًا مؤقتًا في خدمة الملاحة التي نعتمد عليها، ولذلك قد لا تتوفر إمكانية تخطيط المسارات أو الملاحة مؤقتًا.\n\n🔧 نحن على علم بالمشكلة وننتظر عودة الخدمة للعمل بشكل طبيعي.\n\n🚴 يمكنك الاستمرار في الاستمتاع بباقي ميزات QCycle خلال هذه الفترة!\n\nشكرًا لصبركم وتفهمكم. 💚"
-    }
-  ]
+  "announcements": []
 }
